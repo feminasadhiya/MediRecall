@@ -1,6 +1,6 @@
-Flask==3.1.3
-python-dateutil==2.9.0.post0
-APScheduler==3.11.2
-twilio==9.10.2
-python-dotenv==1.0.1
+Flask
+python-dateutil
+APScheduler
+twilio
+python-dotenv
    
