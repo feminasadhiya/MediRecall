@@ -1,0 +1,6 @@
+# existing entries
+env
+.venv
+
+# ignore environment file with credentials
+.env
